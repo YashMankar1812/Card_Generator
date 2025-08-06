@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile Card Generator</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+</head>
+<body>
+    <header>
+      <div class="nav">
+        <h1 class="animate__animated animate__flipInY">Profile Card Generator</h1><br>
+        <div class="switch-info">
+            <label class="switch">
+              <input type="checkbox" id="themeToggle">
+              <span class="slider round"></span>
+            </label>
+        </div>
+      </div>
+    </header>
+    <main>
+        <form id="user-form" class="animate__animated animate__zoomIn form">
+            <h3>Create Your Profile Card</h3>
+            <div class="image-upload">
+                <label for="profile-image">Profile Picture</label>
+                <input type="file" id="profile-image" accept="image/*">
+                <label for="profile-image" class="upload-btn">
+                    <i class="fas fa-upload"></i> Choose Image
+                </label>
+            </div>
+            <input type="text" id="name" placeholder="Full Name" required>
+            <input type="tel" id="phone" placeholder="Phone Number" required>
+            <input type="text" id="village" placeholder="Village/Town" required>
+            <input type="text" id="city" placeholder="City" required>
+            <button type="submit" id="generate-btn">Generate Card</button>
+        </form>
+        <div id="user-card" class="card animate__animated animate__fadeIn">
+            <div class="card-header">
+                <img id="card-profile-img" class="profile-img" src="https://via.placeholder.com/120" alt="Profile Image">
+            </div>
+            <div class="card-body">
+                <h2 class="user-name" id="card-name">John Doe</h2>
+                <div class="user-info">
+                    <p id="card-phone"><i class="fas fa-phone"></i> +1234567890</p>
+                    <p id="card-village"><i class="fas fa-home"></i> Sample Village</p>
+                    <p id="card-city"><i class="fas fa-city"></i> Sample City</p>
+                </div>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+        </div>
+    </main>
+  <script src="scripts.js"></script>
+</body>
+</html>
