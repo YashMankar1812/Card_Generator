@@ -73,3 +73,9 @@
       userCard.classList.remove('animate__animated', 'animate__fadeIn');
   });
 });
+
+
+
+
+
+
